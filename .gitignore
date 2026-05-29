@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+cafeteria.db
+models/*.pkl
+models/*.joblib
+.DS_Store
